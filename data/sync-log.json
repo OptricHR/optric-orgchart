@@ -1,0 +1,30 @@
+[
+  {
+    "startedAt": "2026-05-27T20:02:05.604Z",
+    "finishedAt": "2026-05-27T20:02:05.627Z",
+    "durationMs": 23,
+    "source": "cron",
+    "status": "success",
+    "count": 11,
+    "byEntity": {
+      "YS": 3,
+      "Firefly": 3,
+      "NetSpark": 3,
+      "Tellennium": 2
+    }
+  },
+  {
+    "startedAt": "2026-05-27T20:02:00.164Z",
+    "finishedAt": "2026-05-27T20:02:00.168Z",
+    "durationMs": 4,
+    "source": "manual",
+    "status": "success",
+    "count": 11,
+    "byEntity": {
+      "YS": 3,
+      "Firefly": 3,
+      "NetSpark": 3,
+      "Tellennium": 2
+    }
+  }
+]

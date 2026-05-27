@@ -1,0 +1,21 @@
+{
+  "managerOverrides": {
+    "FF-1": "YS-1",
+    "NS-1": "YS-1"
+  },
+  "titleOverrides": {
+    "FF-1": "VP of Engineering"
+  },
+  "additions": [
+    {
+      "id": "CONTRACTOR-1",
+      "name": "Quinn Hart",
+      "title": "Contractor — Brand Design",
+      "email": "quinn.hart@contractor.example",
+      "entity": "NetSpark",
+      "managerId": "NS-1",
+      "isActive": true
+    }
+  ],
+  "exclusions": ["NS-3"]
+}
