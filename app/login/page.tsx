@@ -7,7 +7,7 @@ export default async function LoginPage({ searchParams }: Props) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
       <div className="w-full max-w-sm rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h1 className="text-lg font-semibold text-slate-900">OPTREC Org Chart</h1>
+        <h1 className="text-lg font-semibold text-slate-900">OPTRIC Org Chart</h1>
         <p className="mt-1 text-sm text-slate-500">Enter the site password to continue.</p>
         <form method="POST" action="/api/auth/login" className="mt-4 space-y-3">
           <input type="hidden" name="next" value={next} />

@@ -63,7 +63,7 @@ const DEFAULTS: NodeSettings = {
   manager: false,
 };
 
-const STORAGE_KEY = "optrec.nodeSettings.v1";
+const STORAGE_KEY = "optric.nodeSettings.v1";
 
 interface ContextValue {
   settings: NodeSettings;

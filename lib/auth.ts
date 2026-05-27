@@ -1,5 +1,5 @@
-export const AUTH_COOKIE = "optrec_auth";
-const AUTH_PAYLOAD = "optrec-authenticated-v1";
+export const AUTH_COOKIE = "optric_auth";
+const AUTH_PAYLOAD = "optric-authenticated-v1";
 
 export function isAuthEnabled(): boolean {
   return Boolean(process.env.SITE_PASSWORD);

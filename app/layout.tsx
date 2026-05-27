@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OPTREC Org Chart",
-  description: "Unified organizational chart for OPTREC entities.",
+  title: "OPTRIC Org Chart",
+  description: "Unified organizational chart for OPTRIC entities.",
 };
 
 export default function RootLayout({

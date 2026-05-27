@@ -1,8 +1,8 @@
-# OPTREC Org Chart — Project Spec
+# OPTRIC Org Chart — Project Spec
 
 ## Goal
 
-Build a web application that displays a unified, interactive org chart for OPTREC,
+Build a web application that displays a unified, interactive org chart for OPTRIC,
 pulling employee data from multiple HR systems and refreshing daily.
 
 ## Data sources

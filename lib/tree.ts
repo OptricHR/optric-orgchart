@@ -12,7 +12,7 @@ export interface TreeNode {
   directReports: number;
 }
 
-const SYNTHETIC_ROOT_ID = "__OPTREC__";
+const SYNTHETIC_ROOT_ID = "__OPTRIC__";
 
 export function buildTree(employees: Employee[]): TreeNode {
   const byId = new Map<string, Employee>();
@@ -55,7 +55,7 @@ export function buildTree(employees: Employee[]): TreeNode {
   const rootChildren = sortChildren(roots).map(toNode);
   return {
     id: SYNTHETIC_ROOT_ID,
-    name: "OPTREC",
+    name: "OPTRIC",
     title: "Organization",
     isSynthetic: true,
     children: rootChildren,

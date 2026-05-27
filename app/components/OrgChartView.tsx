@@ -122,7 +122,7 @@ function OrgChartViewInner() {
   return (
     <div className="flex h-screen flex-col bg-slate-50">
       <header className="flex flex-wrap items-center gap-3 border-b border-slate-200 bg-white px-4 py-3">
-        <h1 className="text-lg font-semibold text-slate-900">OPTREC Org Chart</h1>
+        <h1 className="text-lg font-semibold text-slate-900">OPTRIC Org Chart</h1>
         <div className="flex items-center gap-2">
           {ALL_ENTITIES.map((entity) => {
             const hidden = hiddenEntities.has(entity);
@@ -183,7 +183,7 @@ function OrgChartViewInner() {
             NodeTemplate={OrgChartNode}
             pan
             zoom
-            chartClass="optrec-chart"
+            chartClass="optric-chart"
             containerClass="h-full w-full"
             onClickNode={onClickNode as (n: unknown) => void}
           />
