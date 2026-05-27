@@ -1,13 +1,13 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { AUTH_COOKIE, computeAuthToken } from "@/lib/auth";
+import { AUTH_COOKIE, computeAuthToken, getSitePassword } from "@/lib/auth";
 
 export const runtime = "nodejs";
 
 export async function POST(req: NextRequest) {
   const form = await req.formData();
-  const password = String(form.get("password") ?? "");
+  const password = String(form.get("password") ?? "").trim();
   const next = String(form.get("next") ?? "/");
-  const expected = process.env.SITE_PASSWORD;
+  const expected = getSitePassword();
 
   if (!expected) {
     return NextResponse.json(

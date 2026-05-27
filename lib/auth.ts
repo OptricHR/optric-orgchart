@@ -1,8 +1,15 @@
 export const AUTH_COOKIE = "optric_auth";
 const AUTH_PAYLOAD = "optric-authenticated-v1";
 
+export function getSitePassword(): string | undefined {
+  const raw = process.env.SITE_PASSWORD;
+  if (!raw) return undefined;
+  const trimmed = raw.trim();
+  return trimmed.length > 0 ? trimmed : undefined;
+}
+
 export function isAuthEnabled(): boolean {
-  return Boolean(process.env.SITE_PASSWORD);
+  return getSitePassword() !== undefined;
 }
 
 export async function computeAuthToken(password: string): Promise<string> {

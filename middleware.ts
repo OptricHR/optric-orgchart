@@ -1,5 +1,11 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { AUTH_COOKIE, computeAuthToken, isAuthEnabled, timingSafeEqual } from "@/lib/auth";
+import {
+  AUTH_COOKIE,
+  computeAuthToken,
+  getSitePassword,
+  isAuthEnabled,
+  timingSafeEqual,
+} from "@/lib/auth";
 
 const PUBLIC_PATHS = [
   "/login",
@@ -18,9 +24,12 @@ export async function middleware(req: NextRequest) {
 
   const cookie = req.cookies.get(AUTH_COOKIE)?.value;
   if (cookie) {
-    const expected = await computeAuthToken(process.env.SITE_PASSWORD!);
-    if (timingSafeEqual(cookie, expected)) {
-      return NextResponse.next();
+    const sitePassword = getSitePassword();
+    if (sitePassword) {
+      const expected = await computeAuthToken(sitePassword);
+      if (timingSafeEqual(cookie, expected)) {
+        return NextResponse.next();
+      }
     }
   }
 
